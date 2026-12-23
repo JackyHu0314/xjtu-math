@@ -859,6 +859,24 @@
     "note": "考试日期 2024-02-05；部分选项记不清",
     "answerPath": ""
    }
+  ],
+  "练习题": [
+   {
+    "name": "近世代数 复习题",
+    "ext": "PDF",
+    "path": "课程/抽象代数/试卷与习题/近世代数复习题.pdf",
+    "size": "2.0 MB",
+    "term": "",
+    "termLabel": "",
+    "grade": "",
+    "cls": "",
+    "teacher": "",
+    "author": "",
+    "contributor": "",
+    "answer": true,
+    "note": "11 道填空题、6 道证明题，答案见第 2–3 页",
+    "answerPath": ""
+   }
   ]
  },
  "数学分析": {
